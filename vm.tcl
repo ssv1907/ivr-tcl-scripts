@@ -1,5 +1,8 @@
 # =============================================================================
-# OPTIMIZED BASIC TCL IVR SCRIPT
+# OPTIMIZED BASE TCL IVR SCRIPT
+# Author: Sergey Sergeev @2026
+# License: Apache License, Version 2.0
+# version 3
 # =============================================================================
 
 proc init { } {
