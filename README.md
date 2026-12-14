@@ -29,7 +29,7 @@ For many organizations, full contact center capabilities are simply unnecessary.
 | Script | Description | Documentation |
 | :--- | :--- | :--- |
 | `vm.tcl` *(rename to match your file)* | Auto-attendant with direct extension dialing, digit-by-digit regex validation, business hours/holiday checks, and operator failover. | [Read in Wiki](../../wiki/Direct-Extension-IVR) |
-| `vm-menu.tcl` *(rename to match your file)* | Interactive voice menu routing callers to departments or services based on DTMF keypresses. | [Read in Wiki](../../wiki/DTMF-Menu-IVR) |
+| `vm-menu.tcl` *(rename to match your file)* | Add interactive voice menu routing callers to departments or services based on DTMF keypresses. | [Read in Wiki](../../wiki/DTMF-Menu-IVR) |
 
 ## Key Features
 
