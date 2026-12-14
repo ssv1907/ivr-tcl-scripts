@@ -10,13 +10,13 @@ Cisco Unified Contact Center Express (UCCX) is a powerful enterprise contact cen
 * **Strict Compatibility Matrices:** UCCX enforces tight version dependencies across the entire Cisco UC stack (CUCM and IM&P), making upgrades complex and risky.
 * **High Operational Overhead:** Designing, supporting, and troubleshooting UCCX integrations demands specialized, highly skilled UC engineers.
 
-For many organizations, full contact center capabilities are simply unnecessary. Even in **100% virtualized infrastructures**, running native **TCL IVR scripts directly on a virtual voice gateway (e.g., Cisco CSR 1000v / vCUBE)** eliminates dedicated application servers while providing reliable auto-attendant features, time-of-day routing, and failover handling out of the box.
+For many organizations, full contact center capabilities are simply unnecessary. Even in **100% virtualized infrastructures**, running native **TCL IVR scripts directly on a virtual voice gateway (e.g., Cisco CSR 1000v/vCUBE)** eliminates dedicated application servers while providing reliable auto-attendant features, time-of-day routing, and failover handling out of the box.
 
 ### Virtualized Footprint Comparison (Minimum OVA Requirements)
 
-| Parameter | Cisco UCCX (100 Agents OVA) | Cisco CSR 1000v (vCUBE / Gateway) |
+| Parameter | Cisco UCCX (100 Agents OVA) | Cisco CSR 1000v (vCUBE) |
 | :--- | :--- | :--- |
-| **Environment** | Virtualized (VMware ESXi) | Virtualized (ESXi, KVM, Hyper-V, Cloud) |
+| **Environment** | Virtualized (VMware ESXi) | Virtualized (VMware ESXi) |
 | **vCPU** | 2 vCPU (strict CPU reservation) | 1 vCPU |
 | **vRAM** | 10–16 GB RAM (up to 20 GB in v15) | 4 GB RAM |
 | **Storage (vDisk)** | 146 GB (up to 2× 146 GB for larger profiles) | 8 GB |
@@ -28,8 +28,8 @@ For many organizations, full contact center capabilities are simply unnecessary.
 
 | Script | Description | Documentation |
 | :--- | :--- | :--- |
-| `vm-universal.tcl` *(rename to match your file)* | Auto-attendant with direct extension dialing, digit-by-digit regex validation, business hours/holiday checks, and operator failover. | [Read in Wiki](../../wiki/Direct-Extension-IVR) |
-| `vm-universal-menu.tcl` *(rename to match your file)* | Interactive voice menu routing callers to departments or services based on DTMF keypresses. | [Read in Wiki](../../wiki/DTMF-Menu-IVR) |
+| `vm.tcl` *(rename to match your file)* | Auto-attendant with direct extension dialing, digit-by-digit regex validation, business hours/holiday checks, and operator failover. | [Read in Wiki](../../wiki/Direct-Extension-IVR) |
+| `vm-menu.tcl` *(rename to match your file)* | Interactive voice menu routing callers to departments or services based on DTMF keypresses. | [Read in Wiki](../../wiki/DTMF-Menu-IVR) |
 
 ## Key Features
 
