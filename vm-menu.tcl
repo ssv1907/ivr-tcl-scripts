@@ -307,7 +307,7 @@ proc HandleMenuRouting { current_buffer } {
         }
         "3" {
             # Regular employees: during the day, at 1112; at night, we issue marker “1” (noWorkingTime)
-            set raw_target [expr {$workingTime ? "1112" : "2"}]
+            set raw_target [expr {$workingTime ? "1112" : "1"}]
         }
         "4" {
             # Duty service: during the day, at 1210; at night, issue marker “2” (noWorkingTime0820).
